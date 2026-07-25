@@ -1,6 +1,6 @@
 # The Brijwasi Foundation 🌿
 
-Official website of **The Brijwasi Foundation** — a nonprofit organization committed to social good through education, healthcare, community service, and cultural initiatives.
+Official website of **The Brijwasi Foundation** — a nonprofit organization committed to social good through food drives, awarness initiatives, education and a dedication to Sustainable Development Goal 2: Zero Hunger.
 
 🔗 **Live Site:** [thebrijwasifoundation.in](https://thebrijwasifoundation.in)  
 💻 **Source Code:** [mesonicDEVAJ18/TBF_Website_2.0](https://github.com/mesonicDEVAJ18/TBF_Website_2.0)
